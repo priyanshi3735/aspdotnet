@@ -1,0 +1,7 @@
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\new_project.exe
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\appsettings.Development.json
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\appsettings.json
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\new_project.dll
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\new_project.deps.json
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\new_project.runtimeconfig.json
+C:\Users\dixit\source\repos\new_project\bin\Release\net10.0\publish\new_project.pdb
